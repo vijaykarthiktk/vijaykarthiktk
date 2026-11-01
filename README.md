@@ -71,15 +71,15 @@ It's me, Vijay. you've never heard of me And i've never thought of writing a REA
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 October 2026 - To: 30 October 2026
+From: 24 October 2026 - To: 31 October 2026
 
-Total Time: 26 hrs 7 mins
+Total Time: 25 hrs 4 mins
 
-TypeScript   9 hrs 37 mins         █████████▒░░░░░░░░░░░░░░░   36.80 %
-Svelte       3 hrs 20 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   12.80 %
-Other        2 hrs 24 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.21 %
-Python       1 hr 47 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.82 %
-YAML         1 hr 46 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.79 %
+TypeScript   9 hrs 14 mins         █████████▒░░░░░░░░░░░░░░░   36.80 %
+Svelte       3 hrs 20 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.32 %
+Other        1 hr 57 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 %
+Python       1 hr 47 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   07.10 %
+YAML         1 hr 40 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.69 %
 ```
 
 <!--END_SECTION:waka-->

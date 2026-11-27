@@ -7,12 +7,12 @@ It's me, Vijay. you've never heard of me And i've never thought of writing a REA
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" alt="Man Technologist" width="25" height="25" /> Programming Language
 
 <p align="center">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python2.svg">
   <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Dart/dart2.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/C++/c++2.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Java/java2.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Solidity/solidity2.svg">
   <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/TypeScript/typescript2.svg">
+  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python2.svg">
+  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Go/go2.svg">
+  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/C++/c++2.svg">
+  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Rust/rust2.svg">
 <p/>
     
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Toolbox.png" alt="Speech Balloon" width="25" height="25" /> Tools
@@ -42,8 +42,8 @@ It's me, Vijay. you've never heard of me And i've never thought of writing a REA
 <p align="center">
   <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Flutter/flutter2.svg">
   <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/NextJS/nextjs2.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Django/django2.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Flask/flask2.svg">
+  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/FastAPI/fastapi2.svg">
+  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Svelte/svelte2.svg">
       
 <p/>
 
